@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CATALOG>
+    <STD>
+        <STD-ID>202308949</STD-ID>
+        <NAME>Mohamed Sami Alzaqdi</NAME>
+        <MAJOR>Software Engineering</MAJOR>
+        <GPA>3.0</GPA>
+        <EMAIL>mhammad.s.salzaqdi@gmail.com</EMAIL>
+        <PHONE>0500296690</PHONE>
+        <YEAR>3</YEAR>
+        <PHOTO>profile.jpg</PHOTO>
+
+        <SUMMARY>A motivated and hardworking student who is eager to develop academic and practical skills and gain new experiences that support future career goals. Known for being responsible, a fast learner, and able to work effectively within a team.</SUMMARY>
+
+        <EDUCATION>
+            <DEGREE>Bachelor of Software Engineering</DEGREE>
+            <UNIVERSITY>University of HAIL</UNIVERSITY>
+            <GRADUATION>2027</GRADUATION>
+        </EDUCATION>
+
+        <TECHNICAL_SKILLS>
+            <SKILL>HTML</SKILL>
+            <SKILL>CSS</SKILL>
+            <SKILL>JavaScript</SKILL>
+            <SKILL>C++</SKILL>
+            <SKILL>Java</SKILL>
+            <SKILL>PHP</SKILL>
+            <SKILL>XML</SKILL>
+        </TECHNICAL_SKILLS>
+
+        <PERSONAL_SKILLS>
+            <PSKILL>Effective communication</PSKILL>
+            <PSKILL>Teamwork</PSKILL>
+            <PSKILL>Responsibility</PSKILL>
+            <PSKILL>Fast learning</PSKILL>
+            <PSKILL>Time management</PSKILL>
+            <PSKILL>Problem-solving</PSKILL>
+            <PSKILL>Adaptability</PSKILL>
+            <PSKILL>Presentation and public speaking</PSKILL>
+        </PERSONAL_SKILLS>
+
+        <PROJECTS>
+            <PROJECT>
+                <TITLE>Personal CV Website</TITLE>
+                <DESC>A dynamic CV website built with HTML, CSS, JavaScript, and PHP. All data is stored in XML and loaded automatically — no hardcoded content in HTML.</DESC>
+            </PROJECT>
+            <PROJECT>
+                <TITLE>Quiz Game</TITLE>
+                <DESC>An interactive quiz game built using HTML and JavaScript.</DESC>
+            </PROJECT>
+            <PROJECT>
+                <TITLE>Workshop Presentation</TITLE>
+                <DESC>Conducted a workshop presentation covering key academic topics for peers.</DESC>
+            </PROJECT>
+        </PROJECTS>
+
+        <EXPERIENCE>
+            <JOB>
+                <TITLE>No professional experience yet</TITLE>
+                <DESC>Currently focused on academic projects and self-learning.</DESC>
+            </JOB>
+        </EXPERIENCE>
+
+        <LANGUAGES>
+            <LANGUAGE>
+                <LANG>Arabic</LANG>
+                <LEVEL>Native</LEVEL>
+            </LANGUAGE>
+            <LANGUAGE>
+                <LANG>English</LANG>
+                <LEVEL>Intermediate</LEVEL>
+            </LANGUAGE>
+        </LANGUAGES>
+
+        <LINKEDIN>https://www.linkedin.com/in/mohammed-alzaqdi-141a433b9</LINKEDIN>
+    </STD>
+</CATALOG>
